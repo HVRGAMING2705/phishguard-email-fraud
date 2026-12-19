@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+phishguard.db
+.env
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
